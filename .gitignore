@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter/IPython
+.ipynb_checkpoints
+
+# Logs and outputs
+out/
+logs/
+wandb/
+
+# Large models and checkpoints
+model/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.DS_Store
+
+# System files
+Thumbs.db
